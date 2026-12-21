@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="Arial,sans-serif" fill="white">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#c9fc72"/><stop offset="1" stop-color="#599644"/></linearGradient>
+<filter id="s"><feDropShadow dy="15" stdDeviation="14" flood-opacity=".38"/></filter>
+<g id="phone"><rect width="247" height="502" rx="39" fill="#101311" stroke="#464943" stroke-width="6"/><rect x="86" y="10" width="75" height="17" rx="10" fill="black"/><path d="M25 20h23m147 0h24" stroke="white" stroke-width="4"/></g>
+</defs>
+<path fill="url(#bg)" d="M0 0H800V480H0Z"/>
+<path fill="#ffffff30" d="M-120 480 200 0H290L-30 480M435 480 755 0H835L515 480"/>
+<g transform="rotate(-12 390 240)" filter="url(#s)">
+<g transform="translate(130 9)"><use href="#phone"/>
+<text x="20" y="73" font-weight="900" font-style="italic" font-size="29">PRIME<tspan fill="#b7fb43">FIT</tspan></text>
+<rect x="17" y="99" width="213" height="143" fill="#bcfa50" rx="17"/>
+<path fill="#1112" d="m120 242 86-143h20l-84 143m10 0 77-129v35l-55 94"/>
+<g fill="#111"><text x="30" y="132" font-size="14">Keanggotaan</text><text x="29" y="163" font-size="22" font-weight="bold">Premium</text><text x="29" y="213" font-size="13">Aktif hingga 31 Juli</text></g>
+<rect x="17" y="262" width="213" height="47" rx="23" fill="#b7fb43"/><text x="65" y="291" font-size="14" fill="black" font-weight="bold">Perpanjang</text>
+<text x="21" y="358" font-size="16">Aktivitas</text><path d="M20 382h194M20 416h194" stroke="#333" stroke-width="14"/></g>
+<g transform="translate(411 73)"><use href="#phone"/>
+<text x="20" y="72" font-weight="bold" font-size="20">Transaksi</text>
+<rect x="17" y="99" width="213" height="95" rx="14" fill="#252923"/>
+<text x="32" y="135" fill="#bcfa50" font-size="18" font-weight="bold">Premium</text>
+<text x="32" y="166" font-size="14">Paket bulanan</text>
+<text x="21" y="238" font-size="16">Metode pembayaran</text>
+<rect x="17" y="259" width="213" height="54" rx="14" fill="#252923" stroke="#bcfa50"/>
+<text x="32" y="292" font-size="14">Transfer bank</text><circle fill="#bcfa50" cx="206" cy="286" r="7"/>
+<rect x="17" y="362" width="213" height="47" rx="23" fill="#b7fb43"/><text x="65" y="391" font-size="14" fill="black" font-weight="bold">Konfirmasi</text></g></g></svg>

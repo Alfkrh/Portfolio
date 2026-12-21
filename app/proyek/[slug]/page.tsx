@@ -1,0 +1,40 @@
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowLeft, ExternalLink } from "lucide-react";
+import { projects } from "@/data/projects";
+
+export function generateStaticParams() {
+  return projects.map(({ slug }) => ({ slug }));
+}
+
+async function findProject(params: PageProps<"/proyek/[slug]">["params"]) {
+  const { slug } = await params;
+  return projects.find(p => p.slug === slug) ?? notFound();
+}
+
+export async function generateMetadata({ params }: PageProps<"/proyek/[slug]">) {
+  const project = await findProject(params);
+  return { title: project.title, description: project.summary };
+}
+
+export default async function Detail({ params }: PageProps<"/proyek/[slug]">) {
+  const p = await findProject(params);
+  return <main className="wrap detail py-10">
+    <Link className="text-link" href="/#proyek"><ArrowLeft size={18} aria-hidden/> Kembali ke Proyek</Link>
+    <p className="text-accent mt-12">{p.field} · {p.status}</p>
+    <h1>{p.title}</h1>
+    <p className="body-copy">{p.summary}</p>
+    <figure className="my-10">
+      <Image className="rounded-2xl w-full" src={p.image} alt={p.alt} width={800} height={480} loading="eager" fetchPriority="high" unoptimized/>
+      <figcaption className="text-muted text-sm mt-3">Ilustrasi contoh untuk {p.title}</figcaption>
+    </figure>
+    {Object.entries({ "Masalah": p.problem, "Peran saya": p.role, "Proses": p.process,
+      "Alat": p.tools.join(", ") || "Belum dicantumkan.", "Hasil": p.result }).map(([title, text]) =>
+        <div className="py-6 border-t border-line" key={title}><h2>{title}</h2><p className="body-copy">{text}</p></div>)}
+    <div className="flex gap-4 flex-wrap">
+      {Object.entries({ Demo: p.demo, Repositori: p.repository, "Tonton video": p.video }).map(([label, url]) =>
+        url?.trim() && <a className="btn" key={label} href={url}>{label}<ExternalLink size={18} aria-hidden/></a>)}
+    </div>
+  </main>;
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "presensi-pkl-dan-magang",
+    "title": "Presensi PKL dan Magang",
+    "field": "Web Development",
+    "role": "Pengembang antarmuka dan basis data",
+    "status": "Aplikasi web",
+    "summary": "Website presensi untuk peserta PKL dan magang di Pemerintah Kabupaten Bogor, dikerjakan selama magang di BAPPERIDA.",
+    "problem": "Peserta perlu mencatat kehadiran, sementara pengelola perlu menelusuri catatan setiap peserta dari hari ke hari.",
+    "process": "Saya merancang tampilan responsif, menghubungkan pencatatan kehadiran ke data peserta, lalu menguji apakah setiap entri muncul di riwayat yang sesuai.",
+    "tools": [],
+    "result": "Peserta bisa mencatat kehadiran. Data peserta dan riwayat presensi tersimpan di basis data. Ilustrasi memakai data contoh agar identitas peserta tetap privat.",
+    "image": "/presensi.svg",
+    "alt": "Contoh dasbor presensi Kabupaten Bogor dengan tombol catat masuk dan riwayat harian."
+  },
+  {
+    "slug": "prime-fit",
+    "title": "Prime Fit",
+    "field": "UI/UX Design",
+    "role": "Desainer UI/UX untuk alur keanggotaan",
+    "status": "Rancangan antarmuka",
+    "summary": "Rancangan transaksi dan perpanjangan keanggotaan untuk anggota pusat kebugaran.",
+    "problem": "Sebelum membayar, anggota perlu tahu kapan paketnya berakhir dan bagaimana cara memperpanjangnya.",
+    "process": "Dalam contoh ini, tanggal berakhir dan tombol perpanjangan berada di kartu yang sama. Anggota bisa memeriksa masa aktif tepat sebelum memilih paket.",
+    "tools": [],
+    "result": "Ilustrasi memperlihatkan perpindahan dari informasi keanggotaan ke ringkasan transaksi agar anggota bisa meninjau pilihan sebelum membayar.",
+    "image": "/prime-fit.svg",
+    "alt": "Contoh layar Prime Fit untuk memeriksa masa aktif dan meninjau transaksi perpanjangan."
+  },
+  {
+    "slug": "video-himpunan",
+    "title": "Video Kegiatan Himpunan",
+    "field": "Video Editing",
+    "role": "Dokumentasi dan penyuntingan video",
+    "status": "Video belum dipublikasikan di sini",
+    "summary": "Sebagai anggota Divisi Publikasi dan Dokumentasi, saya membuat konten Instagram untuk Himpunan Sistem Informasi Universitas Nusa Mandiri.",
+    "problem": "Bagaimana menyusun potongan gambar dan suara agar penonton bisa mengikuti cerita?",
+    "process": "Saya mendokumentasikan kegiatan himpunan dan menyunting rekamannya untuk Instagram. Ilustrasi menunjukkan contoh susunan klip dan audio di linimasa penyuntingan.",
+    "tools": [],
+    "result": "Cuplikan dan keputusan penyuntingan akan ditampilkan setelah izin publikasi dikonfirmasi.",
+    "image": "/himpunan.svg",
+    "alt": "Ilustrasi layar penyuntingan video dengan pemandangan pegunungan dan linimasa audio."
+  }
+]

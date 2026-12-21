@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x2="1" y2=".8"><stop stop-color="#78c7ff"/><stop offset="1" stop-color="#2052ce"/></linearGradient>
+<linearGradient id="blue"><stop stop-color="#1756da"/><stop offset="1" stop-color="#39acff"/></linearGradient>
+<filter id="s"><feDropShadow dy="16" stdDeviation="15" flood-opacity=".24"/></filter>
+</defs>
+<path fill="url(#bg)" d="M0 0H800V480H0Z"/>
+<g fill="none" stroke="white" opacity=".22"><circle cx="720" cy="370" r="310"/><circle cx="720" cy="370" r="340"/><circle cx="720" cy="370" r="370"/></g>
+<g transform="translate(78 61)" filter="url(#s)">
+<rect width="644" height="370" rx="17" fill="#f0f5ff"/>
+<path fill="white" d="M17 0H140V370H17Q0 370 0 353V17Q0 0 17 0"/>
+<path fill="#2e6df7" d="M18 21h25v25H18z"/><path d="m23 33 5 5 10-11" stroke="white" fill="none" stroke-width="3"/>
+<text x="49" y="38" font-size="15" font-weight="bold" fill="#184aac">Presensi</text>
+<rect x="12" y="76" width="118" height="34" rx="7" fill="#2467ed"/>
+<g font-size="13"><text x="40" y="98" fill="white">Beranda</text><text x="40" y="138" fill="#4a607a">Riwayat</text><text x="40" y="178" fill="#4a607a">Profil</text></g>
+<g fill="#9dade1"><circle cx="25" cy="94" r="5" fill="white"/><circle cx="25" cy="134" r="5"/><circle cx="25" cy="174" r="5"/></g>
+<text x="164" y="40" font-size="19" font-weight="bold" fill="#152d54">PKL dan Magang</text>
+<text x="475" y="38" font-size="13" fill="#4a607a">Kabupaten Bogor</text>
+<circle cx="606" cy="33" r="13" fill="#a1bbf4"/>
+<rect x="163" y="68" width="457" height="128" rx="12" fill="url(#blue)"/>
+<g fill="white"><text x="184" y="104" font-size="16">Presensi hari ini</text><text x="184" y="160" font-size="40" font-weight="bold">07.58</text><rect x="452" y="112" width="143" height="42" rx="9"/></g>
+<text x="477" y="138" font-size="15" font-weight="bold" fill="#245ac5">Catat Masuk</text>
+<rect x="163" y="215" width="457" height="135" rx="12" fill="white"/>
+<g fill="#233952"><text x="184" y="245" font-size="16" font-weight="bold">Riwayat presensi</text>
+<path stroke="#d2d9ee" d="M183 259H597M183 301H597"/>
+<g font-size="14"><text x="184" y="285">Rabu</text><text x="184" y="329">Selasa</text><text x="310" y="285">07.50</text><text x="310" y="329">07.55</text><text x="415" y="285">16.05</text><text x="415" y="329">16.00</text><g fill="#078568"><text x="540" y="285">Hadir</text><text x="540" y="329">Hadir</text></g></g></g></g></svg>
