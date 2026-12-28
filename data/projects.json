@@ -55,15 +55,21 @@
     "slug": "prime-fit",
     "title": "Prime Fit",
     "field": "UI/UX Design",
-    "role": "Desainer UI/UX untuk alur keanggotaan",
-    "status": "Rancangan antarmuka",
-    "summary": "Rancangan transaksi dan perpanjangan keanggotaan untuk anggota pusat kebugaran.",
-    "problem": "Sebelum membayar, anggota perlu tahu kapan paketnya berakhir dan bagaimana cara memperpanjangnya.",
-    "process": "Dalam contoh ini, tanggal berakhir dan tombol perpanjangan berada di kartu yang sama. Anggota bisa memeriksa masa aktif tepat sebelum memilih paket.",
-    "tools": [],
-    "result": "Ilustrasi memperlihatkan perpindahan dari informasi keanggotaan ke ringkasan transaksi agar anggota bisa meninjau pilihan sebelum membayar.",
-    "image": "/prime-fit.svg",
-    "alt": "Contoh layar Prime Fit untuk memeriksa masa aktif dan meninjau transaksi perpanjangan."
+    "role": "Anggota tim desain UI/UX Prime Fit",
+    "status": "Tugas kelompok kuliah",
+    "summary": "Prime Fit adalah prototipe situs pusat kebugaran yang kami rancang agar pengguna bisa mencari jadwal latihan, memahami biaya keanggotaan, dan memilih kelas yang sesuai.",
+    "problem": "Anggota kesulitan mencari jadwal latihan dan memeriksa status keanggotaan karena pengelola masih mencatatnya secara manual. Pilihan pembayaran juga terbatas dan prosesnya memakan waktu.",
+    "process": "Kami menggunakan metode Design Thinking. Lewat survei daring, wawancara, dan observasi, kami menemukan bahwa anggota ingin melihat jadwal dan biaya dengan cepat. Kami membandingkan situs pusat kebugaran lain, lalu menyusun wireframe dan mengembangkan prototipe interaktif di Figma.",
+    "tools": ["Figma"],
+    "result": "Prototipe menampilkan pilihan kelas berdasarkan jenis latihan serta biaya dan manfaat keanggotaan dalam satu halaman paket. Pengguna bisa mencoba alur pendaftaran, pembayaran, dan perpanjangan keanggotaan.",
+    "image": "/prime-fit.webp",
+    "alt": "Beranda Prime Fit dengan foto ruang latihan dan tombol Daftar Sekarang.",
+    "figma": "https://www.figma.com/design/mAnCt96K2UXH2zNveum61w/Prime-Fit?node-id=0-1",
+    "screenshots": [
+      { "src": "/prime-fit-beranda.webp", "label": "Beranda Prime Fit", "width": 1280, "height": 1424 },
+      { "src": "/prime-fit-kelas.webp", "label": "Pilihan kelas latihan", "width": 1280, "height": 2126 },
+      { "src": "/prime-fit-keanggotaan.webp", "label": "Biaya dan manfaat keanggotaan", "width": 1280, "height": 2060 }
+    ]
   },
   {
     "slug": "video-himpunan",

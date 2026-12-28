@@ -35,7 +35,7 @@ export default async function Detail({ params }: PageProps<"/proyek/[slug]">) {
       "Alat": p.tools.join(", ") || "Belum dicantumkan.", "Hasil": p.result }).map(([title, text]) =>
         <div className="py-6 border-t border-line" key={title}><h2>{title}</h2><p className="body-copy">{text}</p></div>)}
     {p.screenshots && <section className="border-t border-line py-6">
-      <h2 className="mb-4">Tampilan aplikasi</h2>
+      <h2 className="mb-4">{p.figma ? "Tampilan desain" : "Tampilan aplikasi"}</h2>
       {p.screenshots.map(({ src, label, width, height }) =>
         <details key={src} className="border-b border-line">
           <summary className="cursor-pointer py-4 text-accent">{label}</summary>
