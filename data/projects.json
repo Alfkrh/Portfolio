@@ -78,9 +78,8 @@
     "role": "Dokumentasi dan penyuntingan video",
     "status": "PUBDOK Himpunan Sistem Informasi",
     "summary": "Sebagai staf Departemen Publikasi dan Dokumentasi (PUBDOK), saya membuat konten Instagram untuk Himpunan Sistem Informasi Universitas Nusa Mandiri.",
-    "problem": "Bagaimana menyusun potongan gambar dan suara agar penonton bisa mengikuti cerita?",
     "process": "Saya merekam kegiatan himpunan, memilih momen penting, lalu menyusun potongan video dan audio untuk Instagram.",
-    "tools": [],
+    "tools": ["CapCut Desktop"],
     "result": "Enam video kegiatan himpunan tersedia di Instagram dalam bentuk satu unggahan dan lima Reel.",
     "videos": [
       "https://www.instagram.com/p/DSjhaehgN2K/",

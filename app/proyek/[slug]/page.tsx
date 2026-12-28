@@ -1,8 +1,11 @@
+import { Suspense } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { projects } from "@/data/projects";
+
+export const instant = true;
 
 export function generateStaticParams() {
   return projects.map(({ slug }) => ({ slug }));
@@ -18,10 +21,18 @@ export async function generateMetadata({ params }: PageProps<"/proyek/[slug]">) 
   return { title: project.title, description: project.summary };
 }
 
-export default async function Detail({ params }: PageProps<"/proyek/[slug]">) {
-  const p = await findProject(params);
+export default function Detail({ params }: PageProps<"/proyek/[slug]">) {
   return <main className="wrap detail py-10">
     <Link className="text-link" href="/#proyek"><ArrowLeft size={18} aria-hidden/> Kembali ke Proyek</Link>
+    <Suspense fallback={<p role="status" className="mt-12 text-muted">Memuat detail proyek…</p>}>
+      <ProjectContent params={params}/>
+    </Suspense>
+  </main>;
+}
+
+async function ProjectContent({ params }: Pick<PageProps<"/proyek/[slug]">, "params">) {
+  const p = await findProject(params);
+  return <>
     <p className="text-accent mt-12">{p.field} · {p.status}</p>
     <h1>{p.title}</h1>
     <p className="body-copy">{p.summary}</p>
@@ -63,5 +74,5 @@ export default async function Detail({ params }: PageProps<"/proyek/[slug]">) {
       {Object.entries({ "Lihat desain di Figma": p.figma, Demo: p.demo, Repositori: p.repository }).map(([label, url]) =>
         url?.trim() && <a className="btn" key={label} href={url}>{label}<ExternalLink size={18} aria-hidden/></a>)}
     </div>
-  </main>;
+  </>;
 }

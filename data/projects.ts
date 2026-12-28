@@ -7,7 +7,7 @@ export type Project = {
   role: string;
   status: string;
   summary: string;
-  problem: string;
+  problem?: string;
   process: string;
   tools: string[];
   result: string;
