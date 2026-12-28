@@ -54,7 +54,8 @@ for (const width of [360, 768, 1440]) {
     await page.getByRole("button", { name: /Salin email/ }).click();
     await expect(page.getByRole("status")).toHaveText("Email disalin.");
     const address = await page.evaluate(() => navigator.clipboard.readText());
-    await expect(page.getByText("Kirim Email")).toHaveAttribute("href", "mailto:" + address);
+    await expect(page.getByText("Kirim Email")).toHaveAttribute("href", "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(address));
+    await expect(page.getByText("Buka aplikasi email")).toHaveAttribute("href", "mailto:" + address);
     await expect(page.getByText("GitHub")).toHaveAttribute("href", /^https:\/\/github.com\//);
     await expect(page.getByText("LinkedIn")).toHaveAttribute("href", /^https:\/\/www.linkedin.com\//);
     await page.getByText("Ke atas").click();
@@ -95,7 +96,8 @@ test("Tujuan kontak tanpa mengirim pesan", async ({ page }) => {
     });
   });
   const destinations = {
-    "Kirim Email": "mailto:aliffikri2312@gmail.com",
+    "Kirim Email": "https://mail.google.com/mail/?view=cm&fs=1&to=aliffikri2312%40gmail.com",
+    "Buka aplikasi email": "mailto:aliffikri2312@gmail.com",
     GitHub: "https://github.com/Alfkrh",
     LinkedIn: "https://www.linkedin.com/in/alif-fikri-hendriawan-68a16a33a/",
   };

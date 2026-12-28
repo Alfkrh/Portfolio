@@ -17,7 +17,7 @@ export type Project = {
   demo?: string;
   figma?: string;
   repository?: string;
-  video?: string;
+  videos?: string[];
 };
 
 export const projects: Project[] = data;

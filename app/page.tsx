@@ -43,7 +43,7 @@ export default async function Home() {
       </section>
       <About profile={profile}/>
       <section id="pengalaman" className="wrap block-section split">
-        <h2>Pengalaman</h2>
+        <h2>Pengalaman Magang</h2>
         <div>
           <p className="text-accent text-sm mb-3">Agustus hingga November 2026</p>
           <h3>Web Development Intern</h3>
@@ -51,12 +51,40 @@ export default async function Home() {
           <p className="body-copy">Saya merancang antarmuka, mengelola basis data, dan menguji fitur presensi peserta PKL dan magang.</p>
         </div>
       </section>
+      <section id="organisasi" className="wrap block-section split">
+        <h2>Pengalaman Organisasi</h2>
+        <div>
+          <h3>Himpunan Sistem Informasi</h3>
+          <p className="mt-1">Universitas Nusa Mandiri</p>
+          <dl className="mt-6 space-y-5">
+            <div>
+              <dt className="text-accent text-sm mb-1">Periode pertama</dt>
+              <dd>Staf Departemen PSDM</dd>
+            </div>
+            <div>
+              <dt className="text-accent text-sm mb-1">Periode kedua</dt>
+              <dd>Staf Departemen Publikasi dan Dokumentasi (PUBDOK)</dd>
+            </div>
+          </dl>
+          <p className="body-copy">Di PUBDOK, saya mendokumentasikan kegiatan himpunan dan menyunting video untuk Instagram.</p>
+          <Link href="/proyek/video-himpunan" className="text-link mt-4">
+            Lihat proyek video himpunan <ArrowUpRight size={18} aria-hidden/>
+          </Link>
+          <div className="mt-8 pt-8 border-t border-line">
+            <h3>Ketua OSIS</h3>
+            <p className="mt-1">SMK Bina Pendidikan 3</p>
+          </div>
+        </div>
+      </section>
       <section id="kontak" className="wrap block-section split">
         <div><h2>Kontak</h2><p className="body-copy">Punya proyek atau peluang kerja untuk saya?</p></div>
         <div>
           <CopyEmail email={email}/>
           <div className="mt-10 flex gap-5 flex-wrap">
-            <a className="btn primary" href={"mailto:" + email}><Mail size={18} aria-hidden/> Kirim Email</a>
+            <a className="btn primary" href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}`} target="_blank" rel="noopener noreferrer">
+              <Mail size={18} aria-hidden/> Kirim Email
+            </a>
+            <a className="text-link" href={"mailto:" + email}>Buka aplikasi email <ArrowUpRight size={16} aria-hidden/></a>
             <a className="text-link" href="https://github.com/Alfkrh">GitHub <ArrowUpRight size={16} aria-hidden/></a>
             <a className="text-link" href="https://www.linkedin.com/in/alif-fikri-hendriawan-68a16a33a/">LinkedIn <ArrowUpRight size={16} aria-hidden/></a>
           </div>

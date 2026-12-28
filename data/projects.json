@@ -76,12 +76,20 @@
     "title": "Video Kegiatan Himpunan",
     "field": "Video Editing",
     "role": "Dokumentasi dan penyuntingan video",
-    "status": "Video belum dipublikasikan di sini",
-    "summary": "Sebagai anggota Divisi Publikasi dan Dokumentasi, saya membuat konten Instagram untuk Himpunan Sistem Informasi Universitas Nusa Mandiri.",
+    "status": "PUBDOK Himpunan Sistem Informasi",
+    "summary": "Sebagai staf Departemen Publikasi dan Dokumentasi (PUBDOK), saya membuat konten Instagram untuk Himpunan Sistem Informasi Universitas Nusa Mandiri.",
     "problem": "Bagaimana menyusun potongan gambar dan suara agar penonton bisa mengikuti cerita?",
-    "process": "Saya mendokumentasikan kegiatan himpunan dan menyunting rekamannya untuk Instagram. Ilustrasi menunjukkan contoh susunan klip dan audio di linimasa penyuntingan.",
+    "process": "Saya merekam kegiatan himpunan, memilih momen penting, lalu menyusun potongan video dan audio untuk Instagram.",
     "tools": [],
-    "result": "Cuplikan dan keputusan penyuntingan akan ditampilkan setelah izin publikasi dikonfirmasi.",
+    "result": "Enam video kegiatan himpunan tersedia di Instagram dalam bentuk satu unggahan dan lima Reel.",
+    "videos": [
+      "https://www.instagram.com/p/DSjhaehgN2K/",
+      "https://www.instagram.com/reel/DRzM6VSATZy/",
+      "https://www.instagram.com/reel/DRWSSdDgZyA/",
+      "https://www.instagram.com/reel/DP8TMhAgR9i/",
+      "https://www.instagram.com/reel/DP3SSeigWD2/",
+      "https://www.instagram.com/reel/DHqUaLiAetW/"
+    ],
     "image": "/himpunan.svg",
     "alt": "Ilustrasi layar penyuntingan video dengan pemandangan pegunungan dan linimasa audio."
   }

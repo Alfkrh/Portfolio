@@ -25,6 +25,21 @@ export default async function Detail({ params }: PageProps<"/proyek/[slug]">) {
     <p className="text-accent mt-12">{p.field} · {p.status}</p>
     <h1>{p.title}</h1>
     <p className="body-copy">{p.summary}</p>
+    {p.videos?.length ? <section className="mt-8">
+      <h2>Tonton di Instagram</h2>
+      <ol className="mt-4 grid gap-x-8 sm:grid-cols-2">
+        {p.videos.map((url, index) => (
+          <li key={url} className="border-b border-line">
+            <a href={url} target="_blank" rel="noopener noreferrer"
+              className="flex items-center justify-between py-4 text-accent hover:underline">
+              Video {String(index + 1).padStart(2, "0")}
+              <span className="sr-only"> di Instagram (tab baru)</span>
+              <ExternalLink size={18} aria-hidden/>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section> : null}
     <figure className="my-10">
       <Image className="rounded-2xl w-full" src={p.image} alt={p.alt} width={800} height={480} loading="eager" fetchPriority="high" unoptimized/>
       <figcaption className="text-muted text-sm mt-3">
@@ -32,7 +47,7 @@ export default async function Detail({ params }: PageProps<"/proyek/[slug]">) {
       </figcaption>
     </figure>
     {Object.entries({ "Masalah": p.problem, "Peran saya": p.role, "Proses": p.process,
-      "Alat": p.tools.join(", ") || "Belum dicantumkan.", "Hasil": p.result }).map(([title, text]) =>
+      "Alat": p.tools.join(", "), "Hasil": p.result }).map(([title, text]) => text &&
         <div className="py-6 border-t border-line" key={title}><h2>{title}</h2><p className="body-copy">{text}</p></div>)}
     {p.screenshots && <section className="border-t border-line py-6">
       <h2 className="mb-4">{p.figma ? "Tampilan desain" : "Tampilan aplikasi"}</h2>
@@ -45,7 +60,7 @@ export default async function Detail({ params }: PageProps<"/proyek/[slug]">) {
         </details>)}
     </section>}
     <div className="flex gap-4 flex-wrap">
-      {Object.entries({ "Lihat desain di Figma": p.figma, Demo: p.demo, Repositori: p.repository, "Tonton video": p.video }).map(([label, url]) =>
+      {Object.entries({ "Lihat desain di Figma": p.figma, Demo: p.demo, Repositori: p.repository }).map(([label, url]) =>
         url?.trim() && <a className="btn" key={label} href={url}>{label}<ExternalLink size={18} aria-hidden/></a>)}
     </div>
   </main>;
