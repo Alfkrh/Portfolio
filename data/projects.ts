@@ -13,7 +13,9 @@ export type Project = {
   result: string;
   image: string;
   alt: string;
+  screenshots?: { src: string; label: string; width: number; height: number }[];
   demo?: string;
+  figma?: string;
   repository?: string;
   video?: string;
 };

@@ -27,13 +27,25 @@ export default async function Detail({ params }: PageProps<"/proyek/[slug]">) {
     <p className="body-copy">{p.summary}</p>
     <figure className="my-10">
       <Image className="rounded-2xl w-full" src={p.image} alt={p.alt} width={800} height={480} loading="eager" fetchPriority="high" unoptimized/>
-      <figcaption className="text-muted text-sm mt-3">Ilustrasi contoh untuk {p.title}</figcaption>
+      <figcaption className="text-muted text-sm mt-3">
+        {p.screenshots ? p.alt : p.figma ? `Cuplikan desain ${p.title} di Figma` : `Ilustrasi contoh untuk ${p.title}`}
+      </figcaption>
     </figure>
     {Object.entries({ "Masalah": p.problem, "Peran saya": p.role, "Proses": p.process,
       "Alat": p.tools.join(", ") || "Belum dicantumkan.", "Hasil": p.result }).map(([title, text]) =>
         <div className="py-6 border-t border-line" key={title}><h2>{title}</h2><p className="body-copy">{text}</p></div>)}
+    {p.screenshots && <section className="border-t border-line py-6">
+      <h2 className="mb-4">Tampilan aplikasi</h2>
+      {p.screenshots.map(({ src, label, width, height }) =>
+        <details key={src} className="border-b border-line">
+          <summary className="cursor-pointer py-4 text-accent">{label}</summary>
+          <a href={src} className="block mx-auto mb-5 w-fit" aria-label={`Buka gambar penuh untuk ${label}`}>
+            <Image src={src} alt={label} width={width} height={height} className="rounded-xl" unoptimized/>
+          </a>
+        </details>)}
+    </section>}
     <div className="flex gap-4 flex-wrap">
-      {Object.entries({ Demo: p.demo, Repositori: p.repository, "Tonton video": p.video }).map(([label, url]) =>
+      {Object.entries({ "Lihat desain di Figma": p.figma, Demo: p.demo, Repositori: p.repository, "Tonton video": p.video }).map(([label, url]) =>
         url?.trim() && <a className="btn" key={label} href={url}>{label}<ExternalLink size={18} aria-hidden/></a>)}
     </div>
   </main>;

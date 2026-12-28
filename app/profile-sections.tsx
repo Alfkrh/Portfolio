@@ -1,5 +1,5 @@
-import Image from "next/image";
-import { ArrowDown, CodeXml, Download, Film, PenTool } from "lucide-react";
+import { Portraits } from "./portraits";
+import { ArrowDown, Download } from "lucide-react";
 import type { Profile } from "@/data/profile";
 
 export function Hero({ profile }: { profile: Profile }) {
@@ -18,11 +18,7 @@ export function Hero({ profile }: { profile: Profile }) {
             <a className="btn" href="/cv-alif-fikri-hendriawan.pdf" download> <Download size={18} aria-hidden/>Unduh CV</a>
           </div>
         </div>
-        <div className="art" aria-hidden="true">
-          <div className="orbit"/><div className="orbit second"/>
-          <Image src="/simpul.webp" alt="" width={1200} height={1200} unoptimized fetchPriority="high" loading="eager"/>
-          <span><CodeXml/></span><span><PenTool/></span><span><Film/></span>
-        </div>
+        <Portraits name={profile.name}/>
       </div>
     </section>
   );

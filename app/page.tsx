@@ -37,10 +37,9 @@ export default async function Home() {
       <Hero profile={profile}/>
       <section id="proyek" className="wrap block-section">
         <div className="section-title"><h2>Proyek Pilihan</h2></div>
-        {projects.length ? <div className="grid md:grid-cols-3 gap-6">
+        {projects.length ? <div className="grid md:grid-cols-2 gap-6">
           {projects.map(project => <Card key={project.slug} project={project}/>)}
         </div> : <p>Belum ada proyek yang diterbitkan.</p>}
-        <p className="mt-5 text-sm text-muted">Gambar proyek merupakan ilustrasi contoh.</p>
       </section>
       <About profile={profile}/>
       <section id="pengalaman" className="wrap block-section split">
