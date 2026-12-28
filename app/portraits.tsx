@@ -11,10 +11,8 @@ function subscribeMotion(update: () => void) {
 }
 
 const photos = [
-  [2, "bersedekap mengenakan jas almamater"],
   [6, "tersenyum mengenakan kemeja biru tua"],
   [1, "mengangkat kedua tangan di depan dada"],
-  [3, "mengenakan setelan jas hitam"],
   [5, "berpose dengan kedua tangan di bawah dagu"],
   [4, "merapikan jas almamater"],
 ] as const;
